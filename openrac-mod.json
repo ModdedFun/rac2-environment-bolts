@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "id": "rac2-environment-bolts",
+  "name": "Challenge Environment Bolts",
+  "version": "0.3.0",
+  "description": "Gives direct and scripted scenery bolt drops a partial streak bonus in Challenge Mode and works with NG++ run scaling.",
+  "license": "GPL-3.0-or-later",
+  "api": "1.36",
+  "multiplayer": "gameplay",
+  "games": {
+    "rac2": [
+      "ntsc",
+      "pal",
+      "ntsc2"
+    ]
+  },
+  "load": {
+    "after": [
+      "ng-plus-plus",
+      "rac2-challenge-bolt-streak"
+    ]
+  },
+  "hooks": [
+    "rac2.bolt.spawn_pickup",
+    "rac2.bolt.spawn_pickups"
+  ]
+}
