@@ -6,7 +6,7 @@ In Challenge Mode, a scenery drop gets the square root of the current bolt strea
 
 Direct drops also get stock Challenge Mode doubling and the NG++ run scale when enabled. Boosted scripted scenery uses the game's uncounted pickup mode. The level-wide earnings adjustment skips those drops, so the streak bonus keeps its value and stays out of the pacing score. NG++ payout rules still apply. Challenge Bolt Streak 0.2.0 or newer supplies the full active streak on Windows. The add-on can also use the stock streak on its own.
 
-PAL was tested in-game. The two NTSC-U revisions use the matching OpenRAC data addresses.
+PAL was tested in-game. The two NTSC-U revisions use the matching OpenRAC data addresses. In-game tests for those revisions are pending.
 
 ## Build
 
